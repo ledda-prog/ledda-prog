@@ -5,7 +5,6 @@
 💻 Actualmente enfocado en:
 - Python
 - Git y GitHub
-- Desarrollo Web
 - Lógica de programación y estructuras de datos
 
 🚀 Buscando oportunidades de pasantía y experiencia profesional en desarrollo de software.
