@@ -1,24 +1,20 @@
-# 👋 Hola, soy Ignacio Ledda
+# Ignacio Ledda
 
-🎓 Estudiante de la Tecnicatura Superior en Programación en UTN Mendoza.
+Estudiante de programación en UTN Mendoza (2025–2028, finalización estimada). Formación inicial en ciberseguridad en EducaciónIT. Interesado en pasantías y posiciones trainee de desarrollo de software y sistemas.
 
-💻 Actualmente enfocado en:
-- Python
-- Git y GitHub
-- Lógica de programación y estructuras de datos
+## Proyectos destacados
 
-🚀 Buscando oportunidades de pasantía y experiencia profesional en desarrollo de software.
+| Proyecto | Descripción | Tecnologías del proyecto |
+| --- | --- | --- |
+| [Country Data Manager](https://github.com/ledda-prog/tpi_progamacion) | Gestión de datos de países, búsquedas, filtros, estadísticas e interfaz gráfica. Proyecto académico grupal; participación principal en el código. | Python, CSV, Tkinter, unittest, GitHub Actions |
+| [MediaHub — Multimedia Downloader](https://github.com/ledda-prog/descargar_archivos) | Aplicación para procesamiento multimedia autorizado, con versión web y portable para Windows. | Node.js, FFmpeg, PWA, Vercel |
+| [Python Fundamentals & Projects](https://github.com/ledda-prog/programacion-1-python) | Ejercicios y proyectos de lógica, validaciones, listas, matrices y simuladores. | Python |
 
-## 📌 Proyectos destacados
+## Formación y herramientas
 
-- [Programación 1 - Python](https://github.com/ledda-prog/programacion-1-python)  
-  Ejercicios, prácticas y proyectos académicos desarrollados en Python durante Programación I.
+Python · Git · GitHub · Lógica de programación · Estructuras de datos
 
-## 🛠 Tecnologías
+## Contacto
 
-Python · Git · GitHub
-
-## 📫 Contacto
-
-- Email: leddaignacioprog@gmail.com
-- GitHub: @ledda-prog
+- [LinkedIn](https://www.linkedin.com/in/ignacio-ledda-prog)
+- [Correo electrónico](mailto:leddaignacioprog@gmail.com)
